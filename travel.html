@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel: Astha Gupta</title>
+  <meta name="description" content="Travel photo albums and field notes by Astha Gupta.">
+  <meta name="theme-color" content="#0c1116">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="site-header solid" id="nav">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand">Astha Gupta</a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="travel.html" aria-current="page">Travel</a></li>
+          <li><a href="dance.html">Dance</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="art.html">Art</a></li>
+          <li><a href="cooking.html">Cooking</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="cv.html" class="nav-cv">CV</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line class="line-top" x1="3" y1="5.5" x2="17" y2="5.5"></line>
+            <line class="line-mid" x1="3" y1="10" x2="17" y2="10"></line>
+            <line class="line-bot" x1="3" y1="14.5" x2="17" y2="14.5"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="main">
+    <div class="wrap">
+      <header class="page-header">
+        <h1 class="page-title">Travel</h1>
+        <p class="page-lead">Square photo albums by place. Hover over a square to see where and what it is, and click any album to browse the photographs inside.</p>
+      </header>
+
+      <section id="travelEmpty" aria-label="Planned travel album outline">
+        <div class="creative-grid">
+          <div class="prose">
+            <p class="lead">The interactive album grid replaces this outline automatically once trips are added to assets/js/travel.js.</p>
+            <p>Drop photographs into assets/images/travel/ (optionally inside a subfolder per trip) and add each album entry to the TRIPS array. Visitors can open an album and browse every frame in a keyboard-accessible lightbox.</p>
+          </div>
+          <div class="media-frame-slot wide">
+            <span>Cover photograph slot</span>
+            <span>Place trip folders inside assets/images/travel/</span>
+          </div>
+        </div>
+
+        <h2 class="subsection-title">Suggested Trip Album Outline</h2>
+        <div class="outline-list">
+          <article class="outline-row">
+            <div class="outline-label is-accent">Album 1</div>
+            <div class="outline-body">
+              <h3>City or Region Title</h3>
+              <p>One-sentence summary of the trip, highlights, or what made it memorable.</p>
+              <ul class="outline-fields">
+                <li><strong>Location:</strong> City, state, or country</li>
+                <li><strong>Dates:</strong> Month and year</li>
+                <li><strong>Folder:</strong> assets/images/travel/trip-name/</li>
+                <li><strong>Captions:</strong> Place, date, and optional camera note</li>
+              </ul>
+            </div>
+          </article>
+          <article class="outline-row">
+            <div class="outline-label is-gfp">Album 2</div>
+            <div class="outline-body">
+              <h3>Academic Moves and Conferences</h3>
+              <p>Snapshots from visiting labs, conference cities, trains, and campus life.</p>
+              <ul class="outline-fields">
+                <li><strong>Location:</strong> University town or host city</li>
+                <li><strong>Dates:</strong> Term or event dates</li>
+              </ul>
+            </div>
+          </article>
+          <article class="outline-row">
+            <div class="outline-label is-dapi">Album 3</div>
+            <div class="outline-body">
+              <h3>Weekend Trips and Home</h3>
+              <p>Shorter road trips, mountains, coastal stops, or everyday street frames.</p>
+            </div>
+          </article>
+        </div>
+
+        <h2 class="subsection-title">Places Log (Optional)</h2>
+        <div class="outline-list">
+          <article class="outline-row">
+            <div class="outline-label">Month Year</div>
+            <div class="outline-body">
+              <h3>Destination</h3>
+              <p>Favourite neighbourhood, cafe, trail, museum, or food spot worth remembering for next time.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="travel-grid" id="travelGrid" aria-label="Travel photo albums" hidden></section>
+      <section class="album-detail" id="travelDetail" aria-label="Selected travel album" hidden></section>
+
+      <p class="travel-sample-note">Sample photographs sourced from Wikimedia Commons for layout preview. Replace files under assets/images/travel/ and update the TRIPS array in assets/js/travel.js with your own trip photos and notes.</p>
+
+      <p class="archive-note">
+        Other creative sections: <a href="dance.html" class="text-link">Dance</a>, <a href="music.html" class="text-link">Music</a>, <a href="art.html" class="text-link">Art</a>, <a href="cooking.html" class="text-link">Cooking</a>, and <a href="blog.html" class="text-link">Blog</a>.
+      </p>
+    </div>
+  </main>
+
+  <div id="travel-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Travel photograph viewer">
+    <div class="modal-box">
+      <div class="modal-toolbar">
+        <div class="modal-nav-group">
+          <button type="button" class="modal-btn" id="travelModalPrev">Previous</button>
+          <button type="button" class="modal-btn" id="travelModalNext">Next</button>
+        </div>
+        <button type="button" class="modal-btn" id="travelModalClose">Close</button>
+      </div>
+      <img id="travelModalImg" src="assets/images/favicon.svg" alt="">
+      <p class="modal-cap" id="travelModalCap"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="yr">2026</span> Astha Gupta, IISER Berhampur.</p>
+      <div class="footer-links">
+        <a href="cv.html" class="text-link">CV</a>
+        <a href="contact.html" class="text-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/travel.js"></script>
+</body>
+</html>

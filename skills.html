@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills and Methods: Astha Gupta</title>
+  <meta name="description" content="Laboratory skills, molecular biology methods, microscopy, and the HyPro proximity labeling workflow used by Astha Gupta.">
+  <meta name="theme-color" content="#0c1116">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="site-header solid" id="nav">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand">Astha Gupta</a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="skills.html" aria-current="page">Skills</a></li>
+          <li><a href="travel.html">Travel</a></li>
+          <li><a href="dance.html">Dance</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="art.html">Art</a></li>
+          <li><a href="cooking.html">Cooking</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="cv.html" class="nav-cv">CV</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line class="line-top" x1="3" y1="5.5" x2="17" y2="5.5"></line>
+            <line class="line-mid" x1="3" y1="10" x2="17" y2="10"></line>
+            <line class="line-bot" x1="3" y1="14.5" x2="17" y2="14.5"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="main">
+    <div class="wrap">
+      <header class="page-header">
+        <h1 class="page-title">Skills and Methods</h1>
+        <p class="page-lead">Core wet-lab techniques, imaging workflows, and the bench sequence behind hybridization proximity labeling (HyPro).</p>
+      </header>
+
+      <section aria-label="HyPro assay sequence">
+        <h2 class="subsection-title subsection-title-flush">HyPro Bench Sequence</h2>
+        <p class="page-lead workflow-lead">
+          Unlike genetic tagging approaches such as MS2-based RNA-BioID, hybridization proximity labeling operates on fixed, permeabilized cells to inspect native transcripts without altering the locus. Select a stage below to review the corresponding experimental step.
+        </p>
+
+        <div class="workflow-panel">
+          <div class="workflow-tabs" role="tablist" aria-label="HyPro experimental steps">
+            <button type="button" class="workflow-tab" role="tab" aria-selected="true" data-workflow-tab="constructs" id="tab-constructs" aria-controls="panel-constructs">Constructs and Enzyme Prep</button>
+            <button type="button" class="workflow-tab" role="tab" aria-selected="false" tabindex="-1" data-workflow-tab="smifish" id="tab-smifish" aria-controls="panel-smifish">smiFISH Validation</button>
+            <button type="button" class="workflow-tab" role="tab" aria-selected="false" tabindex="-1" data-workflow-tab="hyb" id="tab-hyb" aria-controls="panel-hyb">Hybridization and Recruitment</button>
+            <button type="button" class="workflow-tab" role="tab" aria-selected="false" tabindex="-1" data-workflow-tab="label" id="tab-label" aria-controls="panel-label">Biotinylation and Pull-Down</button>
+            <button type="button" class="workflow-tab" role="tab" aria-selected="false" tabindex="-1" data-workflow-tab="controls" id="tab-controls" aria-controls="panel-controls">Controls and Troubleshooting</button>
+          </div>
+
+          <div class="workflow-detail" role="tabpanel" id="panel-constructs" aria-labelledby="tab-constructs" data-workflow-panel="constructs">
+            <h3>Cloning, expression, and Ni-NTA purification</h3>
+            <p>Recombinant enzyme fusion constructs are cloned, expressed in bacteria, and purified by Ni-NTA affinity chromatography. Purity, yield, and construct identity are checked by SDS-PAGE and Western blotting before any labeling run.</p>
+            <p class="workflow-readout">Key bench outputs: verified plasmid sequence, purified enzyme fraction, and activity confirmation.</p>
+          </div>
+
+          <div class="workflow-detail" role="tabpanel" id="panel-smifish" aria-labelledby="tab-smifish" data-workflow-panel="smifish" hidden>
+            <h3>Single-molecule RNA localization check</h3>
+            <p>Before running proximity enrichment, smiFISH probe sets are designed and hybridized in mammalian cells to confirm that the target mRNA signal is specific, bright enough above background, and localized where expected.</p>
+            <p class="workflow-readout">Key bench outputs: fluorescence microscopy stacks and co-localization analysis confirming target detection.</p>
+          </div>
+
+          <div class="workflow-detail" role="tabpanel" id="panel-hyb" aria-labelledby="tab-hyb" data-workflow-panel="hyb" hidden>
+            <h3>Antisense probe annealing and enzyme recruitment</h3>
+            <p>Fixed and permeabilized cells are incubated with target-specific antisense probes bearing recognition tags, followed by binding of the purified peroxidase fusion enzyme directly to the hybridized sites along the endogenous transcript.</p>
+            <p class="workflow-readout">Key bench outputs: localized enzyme recruitment matched against probe-free and non-target controls.</p>
+          </div>
+
+          <div class="workflow-detail" role="tabpanel" id="panel-label" aria-labelledby="tab-label" data-workflow-panel="label" hidden>
+            <h3>Short-radius biotinylation and streptavidin enrichment</h3>
+            <p>Adding hydrogen peroxide and biotin-phenol generates short-lived biotin-phenoxyl radicals that covalently tag proteins in the immediate neighbourhood of the enzyme (on the order of 20 nm in standard HyPro protocols). Biotinylated proteins are recovered via streptavidin pull-down and prepared for mass spectrometry.</p>
+            <p class="workflow-readout">Key bench outputs: quenched biotinylation reactions, streptavidin-enriched eluates, and MS-ready samples.</p>
+          </div>
+
+          <div class="workflow-detail" role="tabpanel" id="panel-controls" aria-labelledby="tab-controls" data-workflow-panel="controls" hidden>
+            <h3>Sequence diagnosis and assay specificity</h3>
+            <p>Expression failures are tracked back to the sequence and resolved by construct re-engineering. Parallel specificity controls distinguish genuine RNA-proximal proteins from sticky background binders prior to downstream proteomic interpretation.</p>
+            <p class="workflow-readout">Key bench outputs: re-engineered functional construct and reproducible signal-to-background controls.</p>
+          </div>
+        </div>
+      </section>
+
+      <h2 class="subsection-title">Technical Competencies</h2>
+      <div class="ledger compact">
+        <article class="ledger-row">
+          <div class="ledger-meta">
+            <div class="ledger-role">Molecular Biology</div>
+          </div>
+          <div class="ledger-body">
+            <p>PCR, molecular cloning (Gateway and restriction ligation), bacterial transformation, CRISPR guide RNA cloning, plasmid validation, and immunoprecipitation.</p>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <div class="ledger-meta">
+            <div class="ledger-role is-gfp">Protein Biochemistry</div>
+          </div>
+          <div class="ledger-body">
+            <p>Recombinant protein expression, Ni-NTA affinity chromatography, SDS-PAGE, Western blotting, enzyme activity assays, protein extraction, and streptavidin pull-down.</p>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <div class="ledger-meta">
+            <div class="ledger-role is-dapi">RNA Methods</div>
+          </div>
+          <div class="ledger-body">
+            <p>smiFISH probe design, antisense probe design, RNA localization imaging, and hybridization proximity labeling (HyPro).</p>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <div class="ledger-meta">
+            <div class="ledger-role">Imaging and Detection</div>
+          </div>
+          <div class="ledger-body">
+            <p>Fluorescence microscopy (smiFISH and immunofluorescence), co-localization analysis, and gel electrophoresis imaging.</p>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <div class="ledger-meta">
+            <div class="ledger-role is-gfp">Cell Culture and Microfluidics</div>
+          </div>
+          <div class="ledger-body">
+            <p>Mammalian and bacterial cell culture, passaging, cell counting, cryopreservation, and introductory PDMS microfluidic device fabrication.</p>
+          </div>
+        </article>
+
+        <article class="ledger-row">
+          <div class="ledger-meta">
+            <div class="ledger-role is-dapi">Data and Documentation</div>
+          </div>
+          <div class="ledger-body">
+            <p>Basic data analysis, Python (beginner), Linux command line, structured lab notebooks, and reagent inventory management.</p>
+          </div>
+        </article>
+      </div>
+
+      <section aria-label="Protocols and code outline">
+        <h2 class="subsection-title">Protocols, Code, and Resources (To Add Later)</h2>
+        <div class="outline-list">
+          <article class="outline-row">
+            <div class="outline-label is-accent">Bench Protocols</div>
+            <div class="outline-body">
+              <p>Shareable notes or PDF links for buffers, purification steps, smiFISH probe design, or controls.</p>
+            </div>
+          </article>
+          <article class="outline-row">
+            <div class="outline-label is-gfp">Scripts and Notebooks</div>
+            <div class="outline-body">
+              <p>Python or ImageJ/Fiji scripts for quantification, plotting, or co-localization analysis, linked to GitHub or Zenodo.</p>
+            </div>
+          </article>
+          <article class="outline-row">
+            <div class="outline-label is-dapi">Constructs and Datasets</div>
+            <div class="outline-body">
+              <p>Accession IDs, plasmid maps, proteomics deposits, or supplementary files once publicly released.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="yr">2026</span> Astha Gupta, IISER Berhampur.</p>
+      <div class="footer-links">
+        <a href="cv.html" class="text-link">CV</a>
+        <a href="contact.html" class="text-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

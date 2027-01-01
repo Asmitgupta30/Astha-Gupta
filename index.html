@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astha Gupta: RNA Biology and Molecular Cell Biology</title>
+  <meta name="description" content="Personal academic and creative website of Astha Gupta. BS-MS graduate in Biological Sciences from IISER Berhampur; MS thesis on hybridization proximity labeling (HyPro) at IFIB, University of Tübingen.">
+  <meta name="theme-color" content="#0c1116">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Astha Gupta: RNA Biology and Molecular Cell Biology">
+  <meta property="og:description" content="BS-MS graduate in Biological Sciences from IISER Berhampur, seeking a PhD in RNA biology and neuronal cell biology.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Astha Gupta: RNA Biology and Molecular Cell Biology">
+  <meta name="twitter:description" content="BS-MS graduate in Biological Sciences from IISER Berhampur, seeking a PhD in RNA biology and neuronal cell biology.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#directory" class="skip-link">Skip to navigation directory</a>
+
+  <header class="site-header" id="nav">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand" aria-current="page">Astha Gupta</a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="travel.html">Travel</a></li>
+          <li><a href="dance.html">Dance</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="art.html">Art</a></li>
+          <li><a href="cooking.html">Cooking</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="cv.html" class="nav-cv">CV</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line class="line-top" x1="3" y1="5.5" x2="17" y2="5.5"></line>
+            <line class="line-mid" x1="3" y1="10" x2="17" y2="10"></line>
+            <line class="line-bot" x1="3" y1="14.5" x2="17" y2="14.5"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top" aria-label="Hybridization proximity labeling cell simulation">
+      <canvas id="cellField" aria-hidden="true"></canvas>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="wrap hero-layout">
+        <div class="hero-top">
+          <h1>Astha Gupta</h1>
+          <p class="hero-tagline">RNA Biology, Proximity Labeling, and Cellular Imaging</p>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-intro">
+            <p class="hero-summary">
+              I am a BS-MS graduate in Biological Sciences from IISER Berhampur with laboratory training across IISc Bengaluru, IIT (BHU), and the University of Tübingen. My recent thesis built a hybridization proximity labeling (HyPro) workflow to map the protein neighbourhood of a target mRNA, validated with single-molecule fluorescence microscopy. I am currently seeking a PhD position in RNA biology and neuronal cell biology.
+            </p>
+            <div class="hero-actions">
+              <a href="research.html" class="btn-primary">Research experience</a>
+              <a href="about.html" class="btn-secondary">Academic profile</a>
+            </div>
+            <p class="hero-note">
+              <span id="statusText">BS-MS graduate in Biological Sciences, IISER Berhampur (2021 to 2026).</span>
+              <button type="button" id="statusBtn" class="note-cycle">Next note</button>
+            </p>
+          </div>
+
+          <div class="hero-controls">
+            <div class="sim-stages" role="group" aria-label="HyPro and smiFISH stages">
+              <button type="button" class="sim-btn" data-sim-stage="hybridize" aria-pressed="false">Hybridize</button>
+              <button type="button" class="sim-btn" data-sim-stage="recruit" aria-pressed="false">Recruit enzyme</button>
+              <button type="button" class="sim-btn is-active" data-sim-stage="biotin" aria-pressed="true">Biotinylate</button>
+              <button type="button" class="sim-btn" data-sim-stage="smifish" aria-pressed="false">smiFISH view</button>
+            </div>
+            <p class="sim-stage-caption" id="simStageCaption">Peroxide and biotin-phenol generate short-lived radicals tagging proteins near the mRNA while bystanders stay unlabeled.</p>
+            <div class="sim-subcontrols">
+              <button type="button" id="pauseBtn" class="sim-btn" aria-pressed="false">Pause</button>
+              <span class="scale-caption" id="scaleCaption">2 µm cell, ~20 nm radical radius (exaggerated)</span>
+            </div>
+            <div class="hero-scale" aria-hidden="true">
+              <div class="scale-ruler"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-directory" id="directory" aria-label="Site directory">
+      <div class="wrap">
+        <div class="dir-list">
+          <article class="dir-item">
+            <a href="about.html">
+              <h2>About</h2>
+              <p>Academic background, education at IISER Berhampur and Tübingen, languages, and teaching.</p>
+            </a>
+          </article>
+          <article class="dir-item">
+            <a href="research.html">
+              <h2>Research</h2>
+              <p>Master's thesis in the Jansen Lab, molecular biology at IISc Bengaluru, and microfluidics at IIT (BHU).</p>
+            </a>
+          </article>
+          <article class="dir-item">
+            <a href="skills.html">
+              <h2>Skills and Methods</h2>
+              <p>Molecular cloning, protein biochemistry, mammalian cell culture, smiFISH, and the HyPro bench sequence.</p>
+            </a>
+          </article>
+          <article class="dir-item">
+            <a href="travel.html">
+              <h2>Travel</h2>
+              <p>Square photo albums of cities, campuses, and trips with hover descriptions.</p>
+            </a>
+          </article>
+          <article class="dir-item">
+            <a href="cv.html">
+              <h2>Curriculum Vitae</h2>
+              <p>Printable summary of degrees, laboratory appointments, technical competencies, and references.</p>
+            </a>
+          </article>
+          <article class="dir-item">
+            <a href="dance.html">
+              <h2>Dance</h2>
+              <p>Archive for choreography notes, rehearsal clips, and stage recordings.</p>
+            </a>
+          </article>
+          <article class="dir-item">
+            <a href="music.html">
+              <h2>Music and Singing</h2>
+              <p>Vocal recordings, song logs, and practice notes away from the laboratory.</p>
+            </a>
+          </article>
+          <article class="dir-item">
+            <a href="art.html">
+              <h2>Art and Painting</h2>
+              <p>Collections of paintings and works on paper, sorted into inspectable albums.</p>
+            </a>
+          </article>
+          <article class="dir-item">
+            <a href="cooking.html">
+              <h2>Cooking</h2>
+              <p>Recipes, ingredients, and notes from the kitchen.</p>
+            </a>
+          </article>
+          <article class="dir-item">
+            <a href="blog.html">
+              <h2>Blog</h2>
+              <p>Occasional notes on RNA biology, troubleshooting at the bench, and life between labs.</p>
+            </a>
+          </article>
+          <article class="dir-item">
+            <a href="contact.html">
+              <h2>Contact</h2>
+              <p>Email and LinkedIn for PhD inquiries, collaborations, or questions about my work.</p>
+            </a>
+          </article>
+          <!--
+          Add a new page to the directory with:
+          <article class="dir-item">
+            <a href="newpage.html">
+              <h2>Page Title</h2>
+              <p>One-line summary.</p>
+            </a>
+          </article>
+          -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="yr">2026</span> Astha Gupta, IISER Berhampur.</p>
+      <div class="footer-links">
+        <a href="cv.html" class="text-link">CV</a>
+        <a href="contact.html" class="text-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/hypro-sim.js"></script>
+</body>
+</html>

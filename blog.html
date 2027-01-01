@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog: Astha Gupta</title>
+  <meta name="description" content="Blog and notes by Astha Gupta on RNA biology, bench troubleshooting, and life across laboratories.">
+  <meta name="theme-color" content="#0c1116">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="site-header solid" id="nav">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand">Astha Gupta</a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="about.html">About</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="travel.html">Travel</a></li>
+          <li><a href="dance.html">Dance</a></li>
+          <li><a href="music.html">Music</a></li>
+          <li><a href="art.html">Art</a></li>
+          <li><a href="cooking.html">Cooking</a></li>
+          <li><a href="blog.html" aria-current="page">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-right">
+        <a href="cv.html" class="nav-cv">CV</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line class="line-top" x1="3" y1="5.5" x2="17" y2="5.5"></line>
+            <line class="line-mid" x1="3" y1="10" x2="17" y2="10"></line>
+            <line class="line-bot" x1="3" y1="14.5" x2="17" y2="14.5"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main" id="main">
+    <div class="wrap">
+      <header class="page-header">
+        <h1 class="page-title">Blog</h1>
+        <p class="page-lead">Long-form notes on RNA biology, troubleshooting molecular biology assays, and life working across different research groups.</p>
+      </header>
+
+      <section id="postEmpty" aria-label="Planned blog outline">
+        <div class="prose">
+          <p class="lead">This outline disappears automatically as soon as your first post is added to assets/js/posts.js.</p>
+          <p>Each published entry receives its own shareable link (for example, blog.html#your-post-slug) and opens in the built-in reader view.</p>
+        </div>
+
+        <h2 class="subsection-title">Topic Buckets</h2>
+        <div class="outline-list">
+          <article class="outline-row">
+            <div class="outline-label is-accent">Lab Notes</div>
+            <div class="outline-body">
+              <p>Assay optimization, construct troubleshooting, smiFISH controls, and practical protocol reflections.</p>
+            </div>
+          </article>
+          <article class="outline-row">
+            <div class="outline-label is-gfp">Paper Readings</div>
+            <div class="outline-body">
+              <p>Short summaries and questions from recent RNA biology, proximity labeling, and neuronal cell biology papers.</p>
+            </div>
+          </article>
+          <article class="outline-row">
+            <div class="outline-label is-dapi">Academic Journey</div>
+            <div class="outline-body">
+              <p>Notes on moving between IISER Berhampur, IISc Bengaluru, IIT (BHU), and Tübingen, plus PhD application reflections.</p>
+            </div>
+          </article>
+          <article class="outline-row">
+            <div class="outline-label">Creative and Everyday</div>
+            <div class="outline-body">
+              <p>Essays connected to dance, singing, painting, cooking, books, or travel.</p>
+            </div>
+          </article>
+        </div>
+
+        <h2 class="subsection-title">Post Structure Template</h2>
+        <div class="outline-list">
+          <article class="outline-row">
+            <div class="outline-label">Metadata</div>
+            <div class="outline-body">
+              <ul class="outline-fields">
+                <li><strong>slug:</strong> short-url-friendly-id</li>
+                <li><strong>date:</strong> YYYY-MM-DD</li>
+                <li><strong>category:</strong> Lab Notes / Reading / Personal</li>
+                <li><strong>title:</strong> Clear, specific headline</li>
+              </ul>
+            </div>
+          </article>
+          <article class="outline-row">
+            <div class="outline-label">Body Sections</div>
+            <div class="outline-body">
+              <p>One-sentence summary for the index, followed by paragraphs covering the observation or question, context, main notes, and references or links.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="post-list" id="postList" aria-label="Blog posts" hidden></section>
+      <article class="post-reader" id="postReader" aria-label="Article reader" hidden></article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="yr">2026</span> Astha Gupta, IISER Berhampur.</p>
+      <div class="footer-links">
+        <a href="cv.html" class="text-link">CV</a>
+        <a href="contact.html" class="text-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/posts.js"></script>
+</body>
+</html>
